@@ -1,0 +1,8 @@
+CUBE-NAV V8 software validation (no physical robot)
+PASS — 14 Python unit tests: planner including all 12 station pairs, label mapping/confidence, UDP assembly, vision overlays.
+PASS — HTTP/UDP automatic mission test with simulated S3 and synthetic camera frames: early/wrong marker rejection, WAIT_MARKER verification, handoff phase gating, automatic next and return route dispatch, completion at home, operator STOP cancellation.
+PASS — Chromium browser smoke test: current dashboard label confirmation, camera panel navigation, ArUco preview and ambiguity handling.
+PASS — UDP camera integration: actual OpenCV ArUco processing, annotated JPEG/MJPEG preview, freshness expiration.
+PASS — Python server bytecode compilation.
+PASS — WROOM sketch and voice_data.h byte-for-byte unchanged from V7.
+NOT TESTED — ESP32 Arduino compilation or actual movement, motor torque, turning geometry, marker stopping distance, physical U-turn, real YOLO weights, or end-to-end hardware delivery. The mock S3 reports state transitions; this test does not exercise physical firmware transitions.

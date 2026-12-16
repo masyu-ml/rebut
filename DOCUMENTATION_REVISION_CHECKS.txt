@@ -1,0 +1,13 @@
+V8 documentation-only revision
+
+PASS: All 14 Python unit tests.
+PASS: HTTP/UDP automatic mission integration using simulated S3 and synthetic markers.
+PASS: UDP camera integration including ArUco annotation and freshness expiration.
+PASS: Python AST equality with original V8 for all edited Python source/test files.
+PASS: C/C++ non-comment lexical comparison with original V8, including audio data.
+PASS: Dashboard changes restricted to comment lines; inline JavaScript syntax checked with Node.
+PASS: Batch launchers changed only by REM comments.
+PASS: Original JSON configuration, requirements and historical reference files byte-identical.
+
+Not repeated: browser automation smoke test, Arduino compilation, physical hardware testing.
+No operating parameters or executable logic intentionally changed. Keep existing local calibration.
