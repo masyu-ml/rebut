@@ -1,0 +1,28 @@
+# Local credentials and calibration
+/firmware/CUBE_NAV_S3/config.h
+/hub/config.json
+.env
+.env.*
+!.env.example
+
+# Python and editor artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local model weights, recordings and firmware builds
+*.pt
+*.onnx
+*.engine
+*.log
+*.bin
+*.elf
+*.map
+build/
+runs/
